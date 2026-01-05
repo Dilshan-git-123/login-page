@@ -1,0 +1,15 @@
+.one {
+
+    background-color: rgb(179, 52, 52);
+    padding-top: 5px;
+    margin-bottom: 2px;
+    display: inline-block;
+    width: 100%;
+}
+
+body {
+    background-image: url('SIST.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
